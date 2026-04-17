@@ -1,0 +1,42 @@
+﻿<Window x:Class="дз4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:дз4"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="224" Width="413">
+    <Grid>
+        <Canvas>
+            <Border Canvas.Top="20" Canvas.Left="20" 
+                BorderBrush="Blue" BorderThickness="2" 
+                Background="LightBlue"
+                MouseDown="Border_MouseDown" 
+                MouseUp="Border_MouseUp">
+                <Label Content="Всем привет!" Padding="10"/>
+            </Border>
+
+            <Border Canvas.Top="80" Canvas.Left="20" 
+                BorderBrush="Red" BorderThickness="2" 
+                Background="LightPink"
+                MouseDown="Border_MouseDown" 
+                MouseUp="Border_MouseUp">
+                <Label Content="Всем пока :(" Padding="10"/>
+            </Border>
+
+            <Border Canvas.Top="50" Canvas.Left="200" 
+                BorderBrush="Black" BorderThickness="2" 
+                Background="LightGray">
+                <TextBlock Name="txtTarget" 
+                       MinWidth="120" MinHeight="40"
+                       Padding="5"
+                       FontSize="16"
+                       Foreground="Black"
+                       Background="White"
+                       AllowDrop="True" 
+                       Drop="txtTarget_Drop"
+                       Text="Сюда бросать"/>
+            </Border>
+        </Canvas>
+    </Grid>
+</Window>
